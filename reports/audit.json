@@ -1,0 +1,13 @@
+{
+  "border_months": 168,
+  "delta_by_border": {
+    "Canada": -283171,
+    "Mexico": -27892
+  },
+  "observed_ports": 101,
+  "official_benchmarks_checked": 19,
+  "official_benchmarks_matched": 11,
+  "reported_zero_rows": 1,
+  "rows": 8112,
+  "source_sha256": "4be91c3d547c54d11016dc7da7b9a71e37bb139a611ff24d2fd66a93cccbe580"
+}

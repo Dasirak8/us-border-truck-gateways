@@ -1,0 +1,10 @@
+{
+  "publisher": "U.S. Bureau of Transportation Statistics (BTS)",
+  "license": "Public Domain (as declared in BTS dataset metadata)",
+  "metadata_url": "https://data.bts.gov/api/views/keg4-3bc2.json",
+  "retrieved_date_utc": "2026-12-11",
+  "upstream_rows_updated_utc": "2026-11-23T20:28:05+00:00",
+  "query_url": "https://data.bts.gov/resource/keg4-3bc2.csv?%24select=border%2Cport_code%2Cport_name%2Cstate%2Cdate%2Cmeasure%2Cvalue&%24where=measure+%3D+%27Trucks%27+AND+date+%3E%3D+%272019-01-01T00%3A00%3A00%27+AND+date+%3C+%272026-01-01T00%3A00%3A00%27&%24order=border%2Cport_code%2Cdate&%24limit=20000",
+  "rows": 8112,
+  "sha256": "4be91c3d547c54d11016dc7da7b9a71e37bb139a611ff24d2fd66a93cccbe580"
+}
